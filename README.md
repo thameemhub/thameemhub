@@ -1,21 +1,24 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
-  <img src="assets/banner.svg" alt="Mohammed Thameem Sulthan M. | AI &amp; Data Science Engineer. Building Intelligent Systems, One Connection at a Time." width="100%">
-</picture>
+<a href="https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile/hero-mobile.jpg">
+    <img src="assets/profile/hero.jpg" alt="Mohammed Thameem Sulthan M. — AI and Data Science. Open my engineering portfolio." width="100%">
+  </picture>
+</a>
 
-<img src="assets/terminal-intro.svg" alt="AI and data science engineer working on LLMs, retrieval, and computer vision. Patent holder, Google Student Ambassador, and HCLTech Campus Ambassador." width="100%">
+**[Explore my portfolio](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/)** · [Intelligence Lab](https://thameemhub.github.io/thameemhub/) · [LinkedIn](https://www.linkedin.com/in/mohammed-thameem-sulthan-m-01648a328/) · [Email me](mailto:thameem.s.ads@gmail.com)
 
-<p>
-  <a href="https://www.linkedin.com/in/mohammed-thameem-sulthan-m-01648a328/"><img src="assets/contact/linkedin.svg" alt="Connect on LinkedIn" width="112"></a>
-  <a href="mailto:thameem.s.ads@gmail.com"><img src="assets/contact/email.svg" alt="Email Thameem" width="112"></a>
-  <a href="https://github.com/thameemhub"><img src="assets/contact/github.svg" alt="Visit the thameemhub GitHub profile" width="112"></a>
-</p>
-
-**[Explore my AI engineering portfolio](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/)**
+## Selected work
 
 See how VIOLET screens suspicious links, how SysHealth+ and EDITH diagnose hardware faults, and how our team connected document retrieval to ARIA’s speaking avatar. The fourth case study follows my ongoing research into detecting bottle defects from a handful of labeled examples.
 
-**[Enter the Intelligence Lab](https://thameemhub.github.io/thameemhub/)** · [Research](#research--innovation) · [Projects](#intelligence-lab) · [Experience](#professional-experience) · [Telemetry](#developer-telemetry) · [Contact](#contact)
+<p>
+  <a href="https://github.com/thameemhub/Violet_App"><img src="assets/profile/violet.svg" width="345" alt="VIOLET — URL threat intelligence"></a>
+  <a href="https://github.com/thameemhub/Syshealth_and_Edith"><img src="assets/profile/syshealth.svg" width="345" alt="SysHealth+ and EDITH — predictive hardware diagnostics"></a>
+  <a href="https://github.com/LINGESH-0511/UPDATED-A2F-"><img src="assets/profile/aria.svg" width="345" alt="ARIA — document-grounded voice assistant and 3D avatar"></a>
+  <a href="https://github.com/thameemhub/Plastic_Bottle_Defect_Detection_By-FewShot-Object_Detection"><img src="assets/profile/few-shot.svg" width="345" alt="Few-shot defect detection — industrial bottle inspection"></a>
+</p>
+
+[Explore the interactive case studies](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/#work) · [Research](#research--innovation) · [Experience](#professional-experience) · [GitHub activity](#developer-telemetry)
 
 ## Technical identity
 
@@ -38,7 +41,7 @@ collaborations: [applied AI research, generative AI, software development]
 
 ## Research & Innovation
 
-<img src="assets/research-card.svg" alt="Patent holder" width="282">
+**Current manuscript** · Few-shot object detection for industrial bottle defects. Journal manuscript in preparation. [Explore the research](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/#research)
 
 I use small, testable comparisons to study applied AI. In few-shot vision, I’m interested in which mistakes a detector keeps making as the support set grows. In retrieval, I want to know whether the passage a model cites actually supports the claim it makes.
 
@@ -62,9 +65,17 @@ I use small, testable comparisons to study applied AI. In few-shot vision, I’m
   <a href="https://github.com/thameemhub/Violet_App"><img src="assets/stack/development.svg" alt="Development tools — Git · FastAPI · Streamlit · Docker" width="345"></a>
 </p>
 
+<details>
+<summary>See how the tools fit together</summary>
+
 <img src="assets/tech-stack.svg" alt="Labeled data feeds vision models and forecasts. Documents feed retrieval and language models. Both paths lead to evaluation." width="710">
 
+</details>
+
 ## Intelligence Lab
+
+<details>
+<summary>Browse six experiments, their repositories and engineering notes</summary>
 
 Select a card to open its repository, or expand an experiment below to see the method and evidence.
 
@@ -169,6 +180,8 @@ The notebook cleans and scales six weather variables, builds 60-step input windo
 
 </details>
 
+</details>
+
 ## Professional experience
 
 <img src="assets/experience-timeline.svg" alt="AI Intern at CodeWorks Pro, 15 days, applied AI projects and model development. AI &amp; ML Intern at Kaaspro Enterprises, 1 month, machine learning workflows and data-driven problem solving. Drone Sector Intern at Kothari Industrial Corporation Ltd, 10 days, drone technology and engineering applications." width="640">
@@ -193,7 +206,7 @@ As an **HCLTech Campus Ambassador**, I focus on campus participation, technology
 <details>
 <summary>Innovation and community milestones</summary>
 
-- Patent holder.
+- Co-applicant on Indian patent application **202641112208** for the conversational avatar system, published on 25 September 2026. [Official journal entry](https://search.ipindia.gov.in/IPOJournal/Journal/ViewJournal?FileName=ipo-docs%5CIPIndia_Docs%5CPAT%5C2026%5C39_2026%5COfficial+Journal+%2839-2026%29+25.09.2026%29+1st+part.pdf#page=1122)
 - Google Student Ambassador and HCLTech Campus Ambassador.
 - Multiple hackathon wins and technical competition wins.
 - Three internships spanning applied AI, machine learning, and drone engineering.
@@ -207,6 +220,9 @@ As an **HCLTech Campus Ambassador**, I focus on campus participation, technology
   <img src="assets/generated/city-light.svg" alt="Isometric contribution graph for the past 365 days. Each tower represents a day and its height reflects the contribution count." width="100%">
 </picture>
 
+<details>
+<summary>View the activity calendar, language breakdown and refresh details</summary>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg">
   <img src="assets/generated/snake-light.svg" alt="Animated crimson snake moving across the daily GitHub contribution calendar." width="100%">
@@ -219,6 +235,8 @@ As an **HCLTech Campus Ambassador**, I focus on campus participation, technology
 
 The calendar covers the latest 365 UTC dates. Streaks count consecutive contributing days in that window, with today still open. Language shares use GitHub’s byte counts across my public, non-fork repositories. [Daily refresh workflow](https://github.com/thameemhub/thameemhub/actions/workflows/telemetry.yml)
 
+</details>
+
 ## Current research and learning
 
 - **Retrieval evaluation.** Testing how question rewriting and confidence thresholds affect follow-up answers.
@@ -229,6 +247,6 @@ The calendar covers the latest 365 UTC dates. Streaks count consecutive contribu
 
 I’m based in **Chennai, India**, and open to **AI/ML internships, research collaborations, and generative AI projects**. I also welcome freelance development, technical collaborations, and innovation opportunities.
 
-[thameem.s.ads@gmail.com](mailto:thameem.s.ads@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohammed-thameem-sulthan-m-01648a328/) · [GitHub](https://github.com/thameemhub)
+[Portfolio](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/) · [thameem.s.ads@gmail.com](mailto:thameem.s.ads@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohammed-thameem-sulthan-m-01648a328/) · [GitHub](https://github.com/thameemhub)
 
 <img src="assets/footer.svg" alt="Learning Now and Leading Next!" width="100%">
