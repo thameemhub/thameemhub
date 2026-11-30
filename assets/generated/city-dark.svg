@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="302" viewBox="0 0 900 302" role="img"><title>Daily GitHub contributions shown as an isometric city</title>
 <rect width="900" height="302" rx="13" fill="#08090D"/>
 <text x="30" y="36" fill="#00D9FF" font-family="Consolas,monospace" font-weight="400" font-size="13">CONTRIBUTION TOPOGRAPHY</text>
-<text x="28" y="79" fill="#F4F6FC" font-family="Arial,sans-serif" font-weight="700" font-size="35">118 contributions</text>
-<text x="30" y="105" fill="#A4ACBA" font-family="Consolas,monospace" font-weight="400" font-size="15">2025-11-30  /  2026-11-29</text>
-<g fill="#20232E" stroke="#242736" stroke-width=".45"><polygon points="88.4,160.1 102.0,161.4 102.0,163.4 88.4,162.1" fill-opacity=".63"/><polygon points="102.0,161.4 110.6,156.3 110.6,158.3 102.0,163.4" fill-opacity=".85"/><polygon points="97.0,155.0 110.6,156.3 102.0,161.4 88.4,160.1"/></g>
+<text x="28" y="79" fill="#F4F6FC" font-family="Arial,sans-serif" font-weight="700" font-size="35">120 contributions</text>
+<text x="30" y="105" fill="#A4ACBA" font-family="Consolas,monospace" font-weight="400" font-size="15">2025-12-01  /  2026-11-30</text>
 <g fill="#20232E" stroke="#242736" stroke-width=".45"><polygon points="79.2,165.5 92.8,166.8 92.8,168.8 79.2,167.5" fill-opacity=".63"/><polygon points="92.8,166.8 101.4,161.7 101.4,163.7 92.8,168.8" fill-opacity=".85"/><polygon points="87.8,160.4 101.4,161.7 92.8,166.8 79.2,165.5"/></g>
 <g fill="#20232E" stroke="#242736" stroke-width=".45"><polygon points="70.0,170.9 83.6,172.2 83.6,174.2 70.0,172.9" fill-opacity=".63"/><polygon points="83.6,172.2 92.2,167.1 92.2,169.1 83.6,174.2" fill-opacity=".85"/><polygon points="78.6,165.8 92.2,167.1 83.6,172.2 70.0,170.9"/></g>
 <g fill="#20232E" stroke="#242736" stroke-width=".45"><polygon points="60.8,176.3 74.4,177.6 74.4,179.6 60.8,178.3" fill-opacity=".63"/><polygon points="74.4,177.6 83.0,172.5 83.0,174.5 74.4,179.6" fill-opacity=".85"/><polygon points="69.4,171.2 83.0,172.5 74.4,177.6 60.8,176.3"/></g>
@@ -368,5 +367,6 @@
 <g fill="#20232E" stroke="#242736" stroke-width=".45"><polygon points="787.0,258.5 800.6,259.8 800.6,261.8 787.0,260.5" fill-opacity=".63"/><polygon points="800.6,259.8 809.2,254.7 809.2,256.7 800.6,261.8" fill-opacity=".85"/><polygon points="795.6,253.4 809.2,254.7 800.6,259.8 787.0,258.5"/></g>
 <g fill="#20232E" stroke="#242736" stroke-width=".45"><polygon points="777.8,263.9 791.4,265.2 791.4,267.2 777.8,265.9" fill-opacity=".63"/><polygon points="791.4,265.2 800.0,260.1 800.0,262.1 791.4,267.2" fill-opacity=".85"/><polygon points="786.4,258.8 800.0,260.1 791.4,265.2 777.8,263.9"/></g>
 <g fill="#20232E" stroke="#242736" stroke-width=".45"><polygon points="847.6,232.9 861.2,234.2 861.2,236.2 847.6,234.9" fill-opacity=".63"/><polygon points="861.2,234.2 869.8,229.1 869.8,231.1 861.2,236.2" fill-opacity=".85"/><polygon points="856.2,227.8 869.8,229.1 861.2,234.2 847.6,232.9"/></g>
+<g fill="#711635" stroke="#242736" stroke-width=".45"><polygon points="838.4,198.7 852.0,200.0 852.0,241.6 838.4,240.3" fill-opacity=".63"/><polygon points="852.0,200.0 860.6,194.9 860.6,236.5 852.0,241.6" fill-opacity=".85"/><polygon points="847.0,193.6 860.6,194.9 852.0,200.0 838.4,198.7"/></g>
 <text x="30" y="284" fill="#A4ACBA" font-family="Arial,sans-serif" font-weight="400" font-size="13">One tower per day  /  height follows contribution count on a logarithmic scale</text>
 </svg>
