@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-**[Explore my portfolio](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/)** · [Intelligence Lab](https://thameemhub.github.io/thameemhub/) · [LinkedIn](https://www.linkedin.com/in/mohammed-thameem-sulthan-m-01648a328/) · [Email me](mailto:thameem.s.ads@gmail.com)
+[![Explore my portfolio](assets/profile/open-portfolio.svg)](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/) · [Intelligence Lab](https://thameemhub.github.io/thameemhub/) · [LinkedIn](https://www.linkedin.com/in/mohammed-thameem-sulthan-m-01648a328/) · [Email me](mailto:thameem.s.ads@gmail.com)
 
 ## Selected work
 

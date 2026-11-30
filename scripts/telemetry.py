@@ -12,10 +12,10 @@ from xml.etree import ElementTree
 OUTPUT = Path(__file__).resolve().parents[1] / "assets" / "generated"
 OWNER = os.environ.get("GITHUB_REPOSITORY_OWNER", "thameemhub")
 THEMES = {
-    "dark": ("#08090D", "#F4F6FC", "#A4ACBA", "#242736", "#00D9FF",
-             ["#20232E", "#711635", "#AC1743", "#E6224C", "#FF6484"]),
-    "light": ("#F7F7FA", "#13131C", "#505361", "#DADBE2", "#006F82",
-              ["#DFE0E7", "#FCC1CD", "#F97996", "#CE2858", "#97082F"]),
+    "dark": ("#08090D", "#F4F6FC", "#A4ACBA", "#242736", "#FF6464",
+             ["#20232E", "#7C151B", "#BE1E25", "#F33238", "#FF6464"]),
+    "light": ("#F7F7FA", "#13131C", "#505361", "#DADBE2", "#A61820",
+              ["#DFE0E7", "#FFC2BA", "#FF7774", "#CC2731", "#A61820"]),
 }
 
 
@@ -144,7 +144,7 @@ def snake(days, theme):
     body += ['<style>@keyframes slither{to{stroke-dashoffset:-100}}'
              '.snake{animation:slither 50s linear infinite}'
              '@media(prefers-reduced-motion:reduce){.snake{animation:none}}</style>']
-    for length, offset, ink, width in [(1.55, 0, "#FF1744", 8), (.16, 0, accent, 5)]:
+    for length, offset, ink, width in [(1.55, 0, "#FF242D", 8), (.16, 0, accent, 5)]:
         body.append(f'<path d="{path}" pathLength="100" fill="none" stroke="{ink}" stroke-width="{width}" '
                     f'stroke-linecap="round" class="snake" stroke-dasharray="{length} {100-length}" '
                     f'stroke-dashoffset="{offset}"/>')
@@ -175,7 +175,7 @@ def statistics(days, repos, theme):
         percent = 100 * size / sum(langs.values())
         y = 187 + 24*i
         body.extend([label(22,y,name,16,fg), f'<rect x="222" y="{y-10}" width="259" height="6" rx="3" fill="{line}"/>',
-                     f'<rect x="222" y="{y-10}" width="{2.59*percent:.2f}" height="6" rx="3" fill="#E42B55"/>',
+                     f'<rect x="222" y="{y-10}" width="{2.59*percent:.2f}" height="6" rx="3" fill="#FF242D"/>',
                      label(500,y,f"{percent:.1f}%",15,muted,True)])
     body.append(label(22, 308, "RECENTLY PUSHED", 14, accent, True))
     for i, repo in enumerate(recent):
