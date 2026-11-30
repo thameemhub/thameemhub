@@ -11,6 +11,10 @@
   <a href="https://github.com/thameemhub"><img src="assets/contact/github.svg" alt="Visit the thameemhub GitHub profile" width="112"></a>
 </p>
 
+**[Explore my AI engineering portfolio](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/)**
+
+See how VIOLET screens suspicious links, how SysHealth+ and EDITH diagnose hardware faults, and how our team connected document retrieval to ARIA’s speaking avatar. The fourth case study follows my ongoing research into detecting bottle defects from a handful of labeled examples.
+
 **[Enter the Intelligence Lab](https://thameemhub.github.io/thameemhub/)** · [Research](#research--innovation) · [Projects](#intelligence-lab) · [Experience](#professional-experience) · [Telemetry](#developer-telemetry) · [Contact](#contact)
 
 ## Technical identity
