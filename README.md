@@ -1,11 +1,11 @@
-<a href="https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/">
+<a href="https://thameemhub.github.io/">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/profile/hero-mobile.jpg">
     <img src="assets/profile/hero.jpg" alt="Mohammed Thameem Sulthan M. — AI and Data Science. Open my engineering portfolio." width="100%">
   </picture>
 </a>
 
-[![Explore my portfolio](assets/profile/open-portfolio.svg)](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/) · [Intelligence Lab](https://thameemhub.github.io/thameemhub/) · [LinkedIn](https://www.linkedin.com/in/mohammed-thameem-sulthan-m-01648a328/) · [Email me](mailto:thameem.s.ads@gmail.com)
+[![Explore my portfolio](assets/profile/open-portfolio.svg)](https://thameemhub.github.io/) · [Intelligence Lab](https://thameemhub.github.io/thameemhub/) · [LinkedIn](https://www.linkedin.com/in/mohammed-thameem-sulthan-m-01648a328/) · [Email me](mailto:thameem.s.ads@gmail.com)
 
 ## Selected work
 
@@ -18,7 +18,7 @@ See how VIOLET screens suspicious links, how SysHealth+ and EDITH diagnose hardw
   <a href="https://github.com/thameemhub/Plastic_Bottle_Defect_Detection_By-FewShot-Object_Detection"><img src="assets/profile/few-shot.svg" width="345" alt="Few-shot defect detection — industrial bottle inspection"></a>
 </p>
 
-[Explore the interactive case studies](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/#work) · [Research](#research--innovation) · [Experience](#professional-experience) · [GitHub activity](#developer-telemetry)
+[Explore the interactive case studies](https://thameemhub.github.io/#work) · [Research](#research--innovation) · [Experience](#professional-experience) · [GitHub activity](#developer-telemetry)
 
 ## Technical identity
 
@@ -41,7 +41,7 @@ collaborations: [applied AI research, generative AI, software development]
 
 ## Research & Innovation
 
-**Current manuscript** · Few-shot object detection for industrial bottle defects. Journal manuscript in preparation. [Explore the research](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/#research)
+**Current manuscript** · Few-shot object detection for industrial bottle defects. Journal manuscript in preparation. [Explore the research](https://thameemhub.github.io/#research)
 
 I use small, testable comparisons to study applied AI. In few-shot vision, I’m interested in which mistakes a detector keeps making as the support set grows. In retrieval, I want to know whether the passage a model cites actually supports the claim it makes.
 
@@ -247,6 +247,6 @@ The calendar covers the latest 365 UTC dates. Streaks count consecutive contribu
 
 I’m based in **Chennai, India**, and open to **AI/ML internships, research collaborations, and generative AI projects**. I also welcome freelance development, technical collaborations, and innovation opportunities.
 
-[Portfolio](https://thameem-sulthan-ai-portfolio.astuteberry512.chatgpt.site/) · [thameem.s.ads@gmail.com](mailto:thameem.s.ads@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohammed-thameem-sulthan-m-01648a328/) · [GitHub](https://github.com/thameemhub)
+[Portfolio](https://thameemhub.github.io/) · [thameem.s.ads@gmail.com](mailto:thameem.s.ads@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohammed-thameem-sulthan-m-01648a328/) · [GitHub](https://github.com/thameemhub)
 
 <img src="assets/footer.svg" alt="Learning Now and Leading Next!" width="100%">
